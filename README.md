@@ -40,5 +40,9 @@ python intel_cli.py github --input '{"mode":"rising_repos","topicOrKeyword":"mcp
 python intel_cli.py trials --input '{"condition":"oncology","status":"RECRUITING","maxStudies":10}'
 ```
 
+## Want the 5 Ready-to-Import n8n Automation Workflows?
+Get the complete **B2B AI Agent & n8n Intelligence Kit** (5 importable `.json` n8n workflows + Claude/Cursor MCP config + Python CLI + lifetime updates):
+👉 **[Get the n8n + MCP Automation Kit on Gumroad ($19)](https://toanbui4.gumroad.com/l/cpxos)**
+
 ## License
 MIT
