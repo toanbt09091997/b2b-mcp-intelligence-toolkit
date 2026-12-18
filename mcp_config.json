@@ -1,0 +1,16 @@
+{
+  "mcpServers": {
+    "apify-b2b-intelligence": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@apify/actors-mcp-server",
+        "--actors",
+        "toanbd_dev/b2b-domain-signal-enricher,toanbd_dev/sec-edgar-filings-insider-monitor,toanbd_dev/hackernews-b2b-signals-jobs-monitor,toanbd_dev/github-rising-oss-releases-radar,toanbd_dev/clinicaltrials-gov-studies-monitor"
+      ],
+      "env": {
+        "APIFY_TOKEN": "YOUR_APIFY_TOKEN_HERE"
+      }
+    }
+  }
+}
