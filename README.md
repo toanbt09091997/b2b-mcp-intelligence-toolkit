@@ -40,9 +40,9 @@ python intel_cli.py github --input '{"mode":"rising_repos","topicOrKeyword":"mcp
 python intel_cli.py trials --input '{"condition":"oncology","status":"RECRUITING","maxStudies":10}'
 ```
 
-## Want the 5 Ready-to-Import n8n Automation Workflows?
-Get the complete **B2B AI Agent & n8n Intelligence Kit** (5 importable `.json` n8n workflows + Claude/Cursor MCP config + Python CLI + lifetime updates):
-👉 **[Get the n8n + MCP Automation Kit on Gumroad ($19)](https://toanbui4.gumroad.com/l/cpxos)**
+## Ready-to-Use Automation & Browser Kits
+- **[B2B AI Agent & n8n Intelligence Kit ($19)](https://toanbui4.gumroad.com/l/cpxos)** — 5 importable `.json` n8n workflows + Claude/Cursor MCP config + Python CLI + lifetime updates.
+- **[B2B Site X-Ray Chrome Extension ($15)](https://toanbui4.gumroad.com/l/fddzk)** — 1-click Chrome/Brave/Edge Manifest V3 extension for emails, 25+ tech stack detection, buying signals & bulk CSV/JSON export (full source code included).
 
 ## License
 MIT
