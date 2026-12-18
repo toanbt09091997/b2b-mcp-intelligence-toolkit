@@ -41,6 +41,7 @@ python intel_cli.py trials --input '{"condition":"oncology","status":"RECRUITING
 ```
 
 ## Ready-to-Use Automation & Browser Kits
+- **[10 Zero-API-Key n8n Workflows Mega-Pack ($29)](https://toanbui4.gumroad.com/l/unyood)** — 10 standalone n8n workflows for SEC EDGAR, US FDA, EU TED Tenders, Federal Register, ClinicalTrials, HN, OSV.dev CVEs & Hugging Face (no paid API keys required).
 - **[B2B AI Agent & n8n Intelligence Kit ($19)](https://toanbui4.gumroad.com/l/cpxos)** — 5 importable `.json` n8n workflows + Claude/Cursor MCP config + Python CLI + lifetime updates.
 - **[B2B Site X-Ray Chrome Extension ($15)](https://toanbui4.gumroad.com/l/fddzk)** — 1-click Chrome/Brave/Edge Manifest V3 extension for emails, 25+ tech stack detection, buying signals & bulk CSV/JSON export (full source code included).
 
